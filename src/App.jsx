@@ -22,7 +22,7 @@ import { Contact, Footer } from "./sections-end.jsx";
 
 const TWEAK_DEFAULTS = /*EDITMODE-BEGIN*/{
   accent: "#2A6FDB",
-  headline: "Plumbing\n*done right*.",
+  headline: "Plumbing & heating\n*done right*.",
   showEmergencyBar: true,
   fontPairing: "Industrial",
   darkHero: false,

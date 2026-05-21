@@ -7,7 +7,7 @@ function EmergencyBar() {
   return (
     <div className="emergency-bar">
       <span className="dot" />
-      <span><b style={{ fontWeight: 600 }}>24/7 Emergency Service</b><span className="desktop-only"> — burst pipes, no hot water, sewer backups</span></span>
+      <span><b style={{ fontWeight: 600 }}>24/7 Emergency Service</b><span className="desktop-only"> — burst pipes, no hot water, heating failures</span></span>
       <span className="sep">·</span>
       <a href={PP_DATA.brand.phoneHref}>Call {PP_DATA.brand.phone}</a>
     </div>
@@ -28,9 +28,9 @@ function Nav({ onOpenMenu }) {
     <header className="nav">
       <div className="container nav-inner">
         <a href="#top" className="brand">
-          <div className="brand-mark">PP</div>
+          <div className="brand-mark">SP</div>
           <div>
-            <div className="brand-name">Pipeline Pros</div>
+            <div className="brand-name">Spatola Plumbing</div>
             <div className="brand-tag">{PP_DATA.brand.tag}</div>
           </div>
         </a>
@@ -69,8 +69,8 @@ function MobileSheet({ open, onClose }) {
     <div className={`mobile-sheet ${open ? "open" : ""}`}>
       <div className="head">
         <a href="#top" onClick={onClose} className="brand">
-          <div className="brand-mark">PP</div>
-          <div><div className="brand-name">Pipeline Pros</div></div>
+          <div className="brand-mark">SP</div>
+          <div><div className="brand-name">Spatola Plumbing</div></div>
         </a>
         <button className="menu-btn" onClick={onClose} aria-label="Close"><I.X /></button>
       </div>
@@ -106,15 +106,15 @@ function renderHeadline(text) {
 }
 
 function Hero({ accent, headline }) {
-  const h = headline || "Plumbing problems\nhandled like *family*.";
+  const h = headline || "Plumbing & heating\n*done right*.";
   return (
     <section className="hero" id="top">
       <div className="container hero-grid">
         <div>
-          <span className="eyebrow">{PP_DATA.brand.tag.split("·")[0].trim()} · Family-owned plumbing co.</span>
+          <span className="eyebrow">Licensed & Insured · Rahway, NJ</span>
           <h1>{renderHeadline(h)}</h1>
           <p className="hero-sub">
-            Three generations of plumbers serving Oak Ridge and the surrounding towns. We answer the phone, show up on time, and charge what we quote — every time.
+            Jeff Spatola serves Rahway and Union County with honest pricing, fast response, and the kind of quality that keeps neighbors referring him to neighbors. He answers the phone, shows up on time, and charges what he quotes — every time.
           </p>
           <div className="hero-ctas">
             <a href="#contact" className="btn btn-primary btn-lg">Book a Plumber <I.Arrow size={16} className="btn-arrow" /></a>
@@ -122,21 +122,21 @@ function Hero({ accent, headline }) {
           </div>
           <div className="hero-trust">
             <div className="trust-item">
-              <span className="num">4.9</span>
+              <span className="num">4.7</span>
               <div>
                 <div className="stars">
                   {[0,1,2,3,4].map(i => <I.Star key={i} />)}
                 </div>
-                <div style={{ fontSize: 12, marginTop: 2 }}>1,820+ reviews</div>
+                <div style={{ fontSize: 12, marginTop: 2 }}>29+ Google reviews</div>
               </div>
             </div>
             <div className="trust-item">
               <I.Shield size={20} />
-              <div>Licensed · Insured<br/><span style={{ fontSize: 12, opacity: 0.7 }}>License #PL-44219</span></div>
+              <div>Licensed · Insured<br/><span style={{ fontSize: 12, opacity: 0.7 }}>Rahway, NJ</span></div>
             </div>
             <div className="trust-item">
               <I.Clock size={20} />
-              <div>38-min avg arrival<br/><span style={{ fontSize: 12, opacity: 0.7 }}>24/7 emergency</span></div>
+              <div>Fast emergency response<br/><span style={{ fontSize: 12, opacity: 0.7 }}>24/7 availability</span></div>
             </div>
           </div>
         </div>
@@ -154,15 +154,15 @@ function Hero({ accent, headline }) {
           </div>
           <div className="hero-badge top-right">
             <div className="label">What we handle</div>
-            <div className="val" style={{ color: accent }}>Drains · leaks · water heaters</div>
-            <div style={{ fontSize: 12, color: "var(--ink-mute)" }}>Flat-rate quotes · Licensed & insured</div>
+            <div className="val" style={{ color: accent }}>Plumbing · heating · drains</div>
+            <div style={{ fontSize: 12, color: "var(--ink-mute)" }}>Free quotes · Licensed & insured</div>
           </div>
           <div className="hero-badge bottom-left">
             <div style={{ width: 36, height: 36, borderRadius: 8, background: "var(--ink)", color: "var(--paper)", display: "grid", placeItems: "center" }}>
               <I.Check size={18} />
             </div>
             <div>
-              <div style={{ fontFamily: "var(--font-display)", fontSize: 18 }}>100+ jobs completed</div>
+              <div style={{ fontFamily: "var(--font-display)", fontSize: 18 }}>29+ 5-star reviews</div>
             </div>
           </div>
         </div>
@@ -199,7 +199,7 @@ function Services() {
             <h2>Every job<br/><em>done right.</em></h2>
           </div>
           <p>
-            From a dripping faucet to a full re-pipe, the same six plumbers handle every call. No subcontractors, no rotating crew, no surprise upcharges.
+            From a dripping faucet to a furnace installation, Jeff handles every call personally. No subcontractors, no rotating crew — just reliable work at a fair price.
           </p>
         </div>
         <div className="services-grid reveal">
@@ -229,11 +229,11 @@ function WhyUs() {
         <div className="why">
           <div className="section-head" style={{ marginBottom: 0 }}>
             <div>
-              <span className="eyebrow">Why Pipeline Pros</span>
+              <span className="eyebrow">Why Spatola Plumbing</span>
               <h2>The numbers <em>add up</em>.</h2>
             </div>
             <p>
-              No call centers. No commission-only sales pitches. Just licensed plumbers, transparent flat-rate pricing, and the same family name on the truck since 1992.
+              No call centers. No commission-only sales pitches. Just Jeff — a licensed plumber with transparent pricing and a reputation built entirely on referrals and repeat customers.
             </p>
           </div>
           <div className="why-grid">

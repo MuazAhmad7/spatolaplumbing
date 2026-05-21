@@ -5,9 +5,7 @@ import { PP_DATA } from "./data.js";
 // ============= Reviews =============
 function Reviews() {
   const sources = [
-    { name: "Google", icon: <I.Google />, score: "4.9 · 920 reviews" },
-    { name: "Yelp", icon: <I.Yelp />, score: "5.0 · 412 reviews" },
-    { name: "Angi", icon: <I.Angi />, score: "4.9 · 488 reviews" },
+    { name: "Google", icon: <I.Google />, score: "4.7 · 29 reviews" },
   ];
   return (
     <section className="section" id="reviews">
@@ -15,20 +13,20 @@ function Reviews() {
         <div className="section-head reveal">
           <div>
             <span className="eyebrow">Word of mouth</span>
-            <h2>1,800+ neighbors<br/><em>keep coming back.</em></h2>
+            <h2>29+ neighbors<br/><em>keep coming back.</em></h2>
           </div>
           <p>
-            Most of our work comes from referrals — a clean job and a fair invoice tends to travel. Here's what people are saying.
+            Most of Jeff's work comes from referrals — a clean job and a fair invoice travels fast in Rahway. Here's what people are saying.
           </p>
         </div>
 
         <div className="reviews-hero reveal">
           <div className="review-aggregate">
-            <div className="big">4.9<small>/5</small></div>
+            <div className="big">4.7<small>/5</small></div>
             <div className="stars" style={{ marginTop: 8 }}>
               {[0,1,2,3,4].map(i => <I.Star key={i} size={18} />)}
             </div>
-            <div className="count">Based on 1,820 verified customer reviews</div>
+            <div className="count">Based on 29 verified customer reviews</div>
             <div className="sources">
               {sources.map((s) => (
                 <span key={s.name}>{s.icon} {s.name} · {s.score}</span>
@@ -37,7 +35,7 @@ function Reviews() {
           </div>
 
           <div className="reviews-quote">
-            <div className="mark">“</div>
+            <div className="mark">"</div>
             <blockquote>
               {PP_DATA.featuredReview.quote}
             </blockquote>
@@ -96,20 +94,20 @@ function About() {
         </div>
         <div className="reveal">
           <span className="eyebrow">Our story</span>
-          <h2>Three generations<br/><em>under one truck.</em></h2>
+          <h2>Rahway's trusted<br/><em>plumber & heating tech.</em></h2>
           <div className="about-body">
             <p>
-              Frank Senior started Pipeline Pros out of a garage in 1992 with one promise: pick up the phone, show up when you say you will, and never charge for a guess. Thirty-four years later, his granddaughter Sam runs the shop — and that promise hasn't changed.
+              Jeff Spatola has built his reputation one job at a time in Rahway and the surrounding Union County communities. His approach is simple: show up when you say you will, do the work right, and charge a fair price. No surprises, no upsells.
             </p>
             <p>
-              We're not a franchise. We don't have a call center in another state. When you call, you're talking to someone who works in the building next to the trucks, who knows every plumber on the schedule by name.
+              Jeff handles both plumbing and heating — including complex jobs that other contractors have struggled with. When you call Spatola Plumbing, you're talking directly to the person who will show up at your door.
             </p>
           </div>
-          <div className="signature">— Sam Whitlock, Owner</div>
+          <div className="signature">— Jeff Spatola, Owner</div>
           <div className="about-meta">
-            <div><b style={{ color: "var(--ink)" }}>1992</b> · founded</div>
-            <div><b style={{ color: "var(--ink)" }}>14</b> · plumbers on staff</div>
-            <div><b style={{ color: "var(--ink)" }}>$2M</b> · liability coverage</div>
+            <div><b style={{ color: "var(--ink)" }}>NJ</b> · licensed & insured</div>
+            <div><b style={{ color: "var(--ink)" }}>4.7★</b> · Google rating</div>
+            <div><b style={{ color: "var(--ink)" }}>29+</b> · verified reviews</div>
           </div>
         </div>
       </div>
@@ -131,10 +129,10 @@ function ServiceArea() {
         <div className="section-head reveal">
           <div>
             <span className="eyebrow">Service area</span>
-            <h2>If you can see<br/>our trucks, <em>we're nearby</em>.</h2>
+            <h2>If you're in Union County,<br/><em>we're nearby</em>.</h2>
           </div>
           <p>
-            Based in the Foundry District, we cover Oak Ridge and ten neighboring towns. Same flat-rate pricing across the whole map — no fuel surcharges, no zone fees.
+            Based in Rahway, Jeff covers Union County and neighboring Middlesex County towns. Same honest pricing across the whole service area — no fuel surcharges, no zone fees.
           </p>
         </div>
         <div className="area-grid reveal">
@@ -175,7 +173,7 @@ function ServiceArea() {
               ))}
             </ul>
             <div style={{ marginTop: 18, paddingTop: 18, borderTop: "1px solid var(--line)", fontSize: 13, color: "var(--ink-mute)" }}>
-              Don't see your town? Call us — we cover most of the metro.
+              Don't see your town? Call us — we cover most of the region.
             </div>
           </div>
         </div>
@@ -222,12 +220,12 @@ function CTABanner() {
       <div className="container">
         <div className="cta-banner reveal">
           <div>
-            <span className="eyebrow no-rule" style={{ color: "oklch(1 0 0 / 0.7)" }}>Pipe burst? No hot water?</span>
+            <span className="eyebrow no-rule" style={{ color: "oklch(1 0 0 / 0.7)" }}>Pipe burst? No hot water? Heating out?</span>
             <h2 style={{ marginTop: 14 }}>
-              We'll be there <em>before</em> the kettle boils.
+              Call Jeff — he'll <em>be there fast</em>.
             </h2>
             <p style={{ marginTop: 16, fontSize: 16, lineHeight: 1.55, opacity: 0.9, maxWidth: 520 }}>
-              38-minute average response time, 24 hours a day. Flat-rate pricing, no overtime surcharges, real plumber on the phone.
+              Fast emergency response, 24 hours a day. Honest flat-rate pricing, no inflated emergency fees, real plumber on the phone.
             </p>
           </div>
           <div className="actions">

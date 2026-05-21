@@ -35,7 +35,7 @@ function Contact() {
             <h2>Book a plumber<br/>in <em>under a minute</em>.</h2>
           </div>
           <p>
-            Tell us what's happening and we'll text you a confirmed time slot — usually within 15 minutes during business hours. Or just call. We answer.
+            Tell us what's happening and Jeff will get back to you quickly — usually same day. Or just call. He answers.
           </p>
         </div>
 
@@ -44,9 +44,9 @@ function Contact() {
             <div className="contact-block">
               <div className="ic"><I.Phone size={20} /></div>
               <div>
-                <div className="label">Call dispatch</div>
+                <div className="label">Call Jeff</div>
                 <a href={PP_DATA.brand.phoneHref} className="val">{PP_DATA.brand.phone}</a>
-                <div className="sub">Mon–Sun, 24 hours. A real person answers.</div>
+                <div className="sub">Mon–Fri 8a–8p · Sat 8a–5p · Sun closed.</div>
               </div>
             </div>
             <div className="contact-block">
@@ -54,23 +54,23 @@ function Contact() {
               <div>
                 <div className="label">Email</div>
                 <a href={`mailto:${PP_DATA.brand.email}`} className="val">{PP_DATA.brand.email}</a>
-                <div className="sub">Quotes, scheduling, follow-ups. Replies within 2 business hours.</div>
+                <div className="sub">Quotes, scheduling, and follow-ups.</div>
               </div>
             </div>
             <div className="contact-block">
               <div className="ic"><I.Pin size={20} /></div>
               <div>
-                <div className="label">Workshop</div>
+                <div className="label">Address</div>
                 <div className="val">{PP_DATA.brand.address}</div>
-                <div className="sub">Walk-ins welcome 8a–5p weekdays.</div>
+                <div className="sub">Rahway, NJ 07065</div>
               </div>
             </div>
             <div className="contact-block">
               <div className="ic"><I.Clock size={20} /></div>
               <div>
                 <div className="label">Hours</div>
-                <div className="val" style={{ fontSize: 17 }}>Office: Mon–Fri 7a–6p<br/>Dispatch: 24/7/365</div>
-                <div className="sub">No overtime fees on nights, weekends, or holidays.</div>
+                <div className="val" style={{ fontSize: 17 }}>Mon–Fri 8a–8p<br/>Sat 8a–5p · Sun Closed</div>
+                <div className="sub">Emergency calls accepted any time.</div>
               </div>
             </div>
           </div>
@@ -81,7 +81,7 @@ function Contact() {
               <h3>Got it, {form.name.split(" ")[0]}.</h3>
               <p>
                 We've got your request for <b>{form.service.toLowerCase()}</b>.<br/>
-                We'll text {form.phone} with a confirmed time slot in under 15 minutes.
+                Jeff will follow up at {form.phone} as soon as possible.
               </p>
               <div style={{ marginTop: 22 }}>
                 <button className="btn btn-ghost" onClick={() => { setSubmitted(false); setForm({ name: "", phone: "", email: "", service: "Leak / pipe repair", urgency: "Within 48 hours", notes: "" }); }}>Submit another</button>
@@ -94,7 +94,7 @@ function Contact() {
                   <label>Name</label>
                   <input
                     type="text"
-                    placeholder="Sam Whitlock"
+                    placeholder="Your name"
                     value={form.name}
                     onChange={(e) => set("name", e.target.value)}
                     className={errors.name ? "invalid" : ""}
@@ -105,7 +105,7 @@ function Contact() {
                   <label>Phone</label>
                   <input
                     type="tel"
-                    placeholder="(555) 014-7382"
+                    placeholder="(908) 000-0000"
                     value={form.phone}
                     onChange={(e) => set("phone", e.target.value)}
                     className={errors.phone ? "invalid" : ""}
@@ -179,14 +179,14 @@ function Footer() {
         <div className="footer-grid">
           <div>
             <a href="#top" className="brand">
-              <div className="brand-mark">PP</div>
+              <div className="brand-mark">SP</div>
               <div>
-                <div className="brand-name">Pipeline Pros</div>
+                <div className="brand-name">Spatola Plumbing</div>
                 <div className="brand-tag">{PP_DATA.brand.tag}</div>
               </div>
             </a>
             <p className="footer-blurb">
-              Family-run plumbing co. in Oak Ridge. Licensed, insured, and answering the phone since 1992.
+              Plumbing and heating in Rahway, NJ. Licensed, insured, and answering the phone.
             </p>
             <div style={{ display: "flex", gap: 10 }}>
               <a href={PP_DATA.brand.phoneHref} className="btn btn-copper">
@@ -210,7 +210,6 @@ function Footer() {
               <li><a href="#area">Service area</a></li>
               <li><a href="#faq">FAQ</a></li>
               <li><a href="#contact">Contact</a></li>
-              <li><a href="#">Careers</a></li>
             </ul>
           </div>
           <div>
@@ -218,13 +217,13 @@ function Footer() {
             <ul>
               <li><a href={`mailto:${PP_DATA.brand.email}`}>{PP_DATA.brand.email}</a></li>
               <li>{PP_DATA.brand.address}</li>
-              <li>Office: Mon–Fri 7a–6p</li>
-              <li>Dispatch: 24/7/365</li>
+              <li>Mon–Fri 8a–8p</li>
+              <li>Sat 8a–5p · Sun Closed</li>
             </ul>
           </div>
         </div>
         <div className="footer-bottom">
-          <div>© 2026 Pipeline Pros, Inc. · License #PL-44219 · EIN 82-0000000</div>
+          <div>© 2026 Spatola Plumbing and Heating LLC · Licensed & Insured · Rahway, NJ</div>
           <div style={{ display: "flex", gap: 18 }}>
             <a href="#">Privacy</a>
             <a href="#">Terms</a>
